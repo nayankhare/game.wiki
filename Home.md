@@ -1,1 +1,2 @@
-Welcome to the game wiki!
+This is where we put the documentation required.
+
